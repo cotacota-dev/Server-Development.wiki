@@ -1,1 +1,1 @@
-Welcome to the Server-Development wiki!
+今後記載予定
